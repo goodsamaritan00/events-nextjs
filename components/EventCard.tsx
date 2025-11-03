@@ -3,6 +3,7 @@ import Link from "next/link";
 import type {EventItem} from "@/lib/constants";
 
 const EventCard = ({ title, image, slug, location, date, time }: EventItem) => {
+
     return (
         <Link href={`/events/${slug}`} id="event-card">
             <Image src={image} alt={title} width={400} height={300} />

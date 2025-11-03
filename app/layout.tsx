@@ -29,13 +29,13 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-      <Navbar />
-      <div className="absolute inset-0 top-0 z-[-1] min-h-screen">
-          <LightRays />
-      </div>
-        <main>
-            {children}
-        </main>
+          <Navbar />
+          <div className="absolute inset-0 top-0 z-[-1] min-h-screen">
+              <LightRays />
+          </div>
+          <main>
+              {children}
+          </main>
       </body>
     </html>
   );
